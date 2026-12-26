@@ -84,7 +84,12 @@ def block(node):
 
 def table(node):
     rows = [[inline(c) for c in row.children] for section in node.children for row in section.children]
-    widths = [20, 47, 33] if rows[0][0] in ("Label", "標籤") else [24, 28, 48]
+    if rows[0][0] in ("Label", "標籤"):
+        widths = [20, 47, 33]
+    elif rows[0][1].startswith(("Possible methods", "可能的手段")):
+        widths = [27, 43, 30]
+    else:
+        widths = [24, 28, 48]
     spec = "".join(r">{\raggedright\arraybackslash}p{" + f"{w / 100:.2f}" + r"\tablewidth}" for w in widths)
     lines = [r"\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}",
              r"\tablewidth=\dimexpr\linewidth-4\tabcolsep\relax",
@@ -121,7 +126,8 @@ def render(directory, lang):
             command = "paperPart"
         else:
             command = {"h2": "section", "h3": "subsection", "h4": "subsubsection"}[node.tag]
-        result.append(rf"\Needspace{{6\baselineskip}}\{command}" + r"{\texorpdfstring{"
+        space = {"paperPart": 16, "section": 10}.get(command, 6)
+        result.append(rf"\Needspace{{{space}\baselineskip}}\{command}" + r"{\texorpdfstring{"
                       + inline(node.children[0]) + "}{" + name.translate(PLAIN) + "}}")
     out = (ROOT / "latex/paper.tex").read_text(encoding="utf-8")
     for key, value in {"@LANGUAGE@": r"\Chinesetrue" if lang == "zh-TW" else "", "@LANG@": lang,
