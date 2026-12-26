@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "To cite this work, use the version DOI in the preferred citation."
+title: "CCP Cognitive Warfare Against Taiwan: Deconstructing Structure, Technology & Operational Chains"
+type: dataset
+version: "1.0.0"
+date-released: 2026-12-26
+authors:
+  - family-names: Lai
+    given-names: Kris
+    affiliation: Aomi Labs
+    orcid: "https://orcid.org/0009-0000-2223-4826"
+repository-code: "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: "CCP Cognitive Warfare Against Taiwan: Deconstructing Structure, Technology & Operational Chains"
+  authors:
+    - family-names: Lai
+      given-names: Kris
+      affiliation: Aomi Labs
+      orcid: "https://orcid.org/0009-0000-2223-4826"
+  year: 2026
+  date-published: 2026-12-26
+  version: "1.0.0"
+  publisher:
+    name: Zenodo
+  license: CC-BY-4.0
+  notes: "Bilingual working paper (English and Traditional Chinese), not peer reviewed."
