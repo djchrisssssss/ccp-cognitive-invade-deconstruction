@@ -69,9 +69,9 @@ Key claims are labeled by strength of evidence: court finding, platform attribut
 
 ## 引用查核 / Citation Checking
 
-引用來源已在可取得的範圍內核對書目與內容。無法取得原始來源的項目在文中標示「⚠️ 未確認」，查核報告逐條列出依據與限制。
+引用來源已在可取得的範圍內核對書目與內容。無法確認的關鍵細節在文中標示「⚠️ 未確認」，查核報告逐條列出依據與限制。
 
-Citations were checked for bibliographic details and content as far as the sources could be accessed. Items whose primary source could not be checked are marked "⚠️ Unconfirmed" in the text, and the verification reports give the basis and limits for each entry.
+Citations were checked for bibliographic details and content as far as the sources could be accessed. Central details that could not be confirmed are marked "⚠️ Unconfirmed" in the text, and the verification reports give the basis and limits for each entry.
 
 ## 如何引用 / How to Cite
 

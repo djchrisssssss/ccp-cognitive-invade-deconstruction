@@ -473,7 +473,7 @@ The following statements concern widely documented platform features or structur
 
 ### [36] 50 Cent Party (Internet Commentator System)
 
-**Cited claim**: First hired in October 2004 in Changsha at 0.5 RMB per post; Hu Jintao's January 2007 speech; Ministry of Culture training sessions by 2008.
+**Cited claim**: Changsha hired internet commentators in October 2004, one of the earliest known examples, at 0.5 RMB per post; Hu Jintao's January 2007 speech; Ministry of Culture training sessions by 2008.
 
 - **Result**: consistent with the Wikipedia article "50 Cent Party" (opened)
 - **Limit**: the article relies on David Bandurski, "China's Guerrilla War for the Web" (*Far Eastern Economic Review*, July 2008), for the training sessions; that piece was not opened
@@ -643,7 +643,7 @@ The following statements concern widely documented platform features or structur
 
 ### [48] China Mobile (2024-03-21) — 2023 Annual Results press release
 
-**Cited claim**: 3.2: China Mobile had about 991 million mobile subscribers at end-2023; the parent groups of the three carriers are central enterprises supervised by SASAC.
+**Cited claim**: 3.2: large Chinese carriers can have hundreds of millions of subscribers; the parent groups of the three carriers are central enterprises supervised by SASAC.
 
 - **Result**: 991 million mobile subscribers at end-2023 (company release); the three parent groups appear on the SASAC list of central enterprises, as reprinted by The Paper
 - **Limit**: The list was read in a reprint, not on the SASAC website
