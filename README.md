@@ -103,9 +103,9 @@ python scripts/build_papers.py
 
 ## AI 工具使用 / Use of AI Tools
 
-作者使用 Anthropic 的 Claude 模型協助起草、翻譯、查核引用與排版。論點、推論與結論由作者負責。
+作者使用 GPT（GPT-5.4、GPT-6.3 Astra，透過 Codex）、Claude（Opus 4、Opus 5.5、Opus 5.6、Sonnet 5.5、Fable 5、Fable 5.2，透過 Claude Code）與 Grok 4.7（包括透過 Grok Build），協助資料查找、中英文編修、重算、驗證、排版及發行準備。證據以所引原始文件與資料為準。本研究未經同儕審查。
 
-Anthropic's Claude models assisted with drafting, translation, citation checking and typesetting. The author is responsible for all arguments, inferences and conclusions.
+The author used GPT models (GPT-5.4, GPT-6.3 Astra) through Codex, Claude models (Opus 4, Opus 5.5, Opus 5.6, Sonnet 5.5, Fable 5, Fable 5.2) through Claude Code, and Grok 4.7, including through Grok Build, to help with research, bilingual editing, calculations, validation, typesetting and release preparation. The cited documents and data are the evidence. The study has not been peer reviewed.
 
 ## 授權 / License
 
