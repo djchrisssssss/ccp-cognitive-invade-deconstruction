@@ -1,5 +1,7 @@
 # 中共對台網路認知作戰解構
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656424.svg)](https://doi.org/10.5281/zenodo.25656424)
+
 **CCP Cognitive Warfare Against Taiwan: Deconstructing Structure, Technology & Operational Chains**
 
 Kris Lai · Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · k@aomilabs.com
@@ -75,7 +77,7 @@ Citations were checked for bibliographic details and content as far as the sourc
 
 ## 如何引用 / How to Cite
 
-Lai, K. (2026). *CCP Cognitive Warfare Against Taiwan: Deconstructing Structure, Technology & Operational Chains* (Version 1.0.0) [Working paper]. Zenodo.
+Lai, K. (2026). *CCP Cognitive Warfare Against Taiwan: Deconstructing Structure, Technology & Operational Chains* (Version 1.0.0) [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.25656424
 
 ```bibtex
 @misc{lai2026ccpcognitivewarfare,
@@ -84,6 +86,8 @@ Lai, K. (2026). *CCP Cognitive Warfare Against Taiwan: Deconstructing Structure,
   year      = {2026},
   version   = {1.0.0},
   publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25656424},
+  url       = {https://doi.org/10.5281/zenodo.25656424},
   note      = {Working paper, not peer reviewed}
 }
 ```

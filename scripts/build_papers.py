@@ -16,7 +16,7 @@ from pypdf import PdfReader, PdfWriter
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction"
 VERSION = "1.0.0"
-DOI = ""  # version DOI, printed under the author line when set
+DOI = "10.5281/zenodo.25656424"  # version DOI, printed under the author line when set
 STATUS = {"en": "Working paper, not peer reviewed", "zh-TW": "工作論文，未經同儕審查"}
 EPOCH = "1798243200"  # 2026-12-26T00:00:00Z
 NAMES = {"en": "ccp-cognitive-warfare-taiwan-en", "zh-TW": "ccp-cognitive-warfare-taiwan-zh-TW"}

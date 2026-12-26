@@ -24,5 +24,7 @@ preferred-citation:
   version: "1.0.0"
   publisher:
     name: Zenodo
+  doi: "10.5281/zenodo.25656424"
+  url: "https://doi.org/10.5281/zenodo.25656424"
   license: CC-BY-4.0
   notes: "Bilingual working paper (English and Traditional Chinese), not peer reviewed."
