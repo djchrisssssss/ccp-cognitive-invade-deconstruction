@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction"
 VERSION = "1.0.0"
 DATE = "2026-12-26"
+DOI = ""  # version DOI, printed under the author line when set
+STATUS = {"en": "Working paper, not peer reviewed", "zh-TW": "工作論文，未經同儕審查"}
 EPOCH = "1798243200"  # 2026-12-26T00:00:00Z
 NAMES = {"en": "ccp-cognitive-warfare-taiwan-en", "zh-TW": "ccp-cognitive-warfare-taiwan-zh-TW"}
 MD = MarkdownIt("commonmark", {"html": False}).enable("table")
@@ -25,7 +27,7 @@ ESC = str.maketrans({**{c: "\\" + c for c in "#$%&_{}"},
                      "→": r"$\rightarrow$", "×": r"$\times$", "\ufe0f": "", "⚠": r"\warn{}"})
 PLAIN = {c: ESC[c] for c in map(ord, "#$%&_{}")}
 REF = r"\[(\d+b?)\]"
-URL = re.compile(r"https?://[^\s，。；）〉)]+[^\s，。；）〉).,;]")
+URL = re.compile(r"https?://[!-~]*[!-~](?<![).,;])")
 
 
 def text(s):
@@ -124,7 +126,8 @@ def render(directory, lang):
     out = (ROOT / "latex/paper.tex").read_text(encoding="utf-8")
     for key, value in {"@LANGUAGE@": r"\Chinesetrue" if lang == "zh-TW" else "", "@LANG@": lang,
                        "@TITLE@": title.translate(ESC), "@SHORT@": text(main), "@VERSION@": VERSION,
-                       "@DATE@": DATE, "@BODY@": "\n\n".join(result)}.items():
+                       "@DATE@": DATE, "@STATUS@": STATUS[lang],
+                       "@DOI@": rf"\quad\href{{https://doi.org/{DOI}}}{{doi:{DOI}}}" if DOI else "", "@BODY@": "\n\n".join(result)}.items():
         out = out.replace(key, value)
     targets = re.findall(r"\\entry\{(\d+b?)\}", out)
     cited = set(re.findall(r"\\hyperlink\{ref(\d+b?)\}", out))
