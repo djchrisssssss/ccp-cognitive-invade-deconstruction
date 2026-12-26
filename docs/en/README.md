@@ -1,5 +1,13 @@
 # CCP Cognitive Warfare Against Taiwan: Deconstructing Structure, Technology & Operational Chains
 
+## Abstract
+
+This working paper gathers public evidence on online influence operations by the Chinese Communist Party (CCP) against Taiwan and sets out a framework for analyzing them. It asks how such operations could be organized, what technology and channels they use, and which parts of the picture are supported by evidence. It covers doctrine and institutions since 1999, command structure, personnel, account supply, automation and generative AI, news media and social platforms, economic coercion, public figures, an integrated model of an operation, and defense.
+
+Key claims carry one of five labels: court finding, platform attribution, government statement, inference, or author's view. The integrated model and many operational details are the author's inferences, not established facts. Platform attribution does not show who directed an account, and the measured effect of these operations on public opinion remains uncertain.
+
+**Keywords:** cognitive warfare; information operations; influence operations; disinformation; Taiwan; China; coordinated inauthentic behavior; generative AI
+
 ---
 
 Most people's understanding of "war" remains at the kinetic level — missile trajectories, amphibious landings, air superiority contests. The author believes that, for the CCP, attacking Taiwan is not a single-axis operation; cognitive domain warfare is already underway, and its cost-effectiveness ratio may exceed that of conventional weapons systems [Author's view].

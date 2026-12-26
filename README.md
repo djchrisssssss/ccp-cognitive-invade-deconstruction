@@ -90,7 +90,7 @@ Lai, K. (2026). *CCP Cognitive Warfare Against Taiwan: Deconstructing Structure,
 
 ## 建置 PDF / Building the PDFs
 
-需要 Python 3.12 與 [Tectonic](https://tectonic-typesetting.github.io/)。 / Requires Python 3.12 and [Tectonic](https://tectonic-typesetting.github.io/).
+需要 macOS（使用內建的宋體與楷體）、Python 3.12 與 [Tectonic](https://tectonic-typesetting.github.io/)。 / Requires macOS (for the built-in Songti and Kaiti fonts), Python 3.12 and [Tectonic](https://tectonic-typesetting.github.io/).
 
 ```bash
 pip install -r scripts/requirements.txt
