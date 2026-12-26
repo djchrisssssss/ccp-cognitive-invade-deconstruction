@@ -16,3 +16,7 @@
 # Environment
 .env
 .env.*
+
+# Build output
+output/
+__pycache__/
